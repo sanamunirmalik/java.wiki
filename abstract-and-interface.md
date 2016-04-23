@@ -11,9 +11,12 @@
 ***
 
 Abstract code
+
 package shape;
+
 abstract class shape {
- abstract void display();
+ 
+abstract void display();
 }
 class R extends shape
 {
