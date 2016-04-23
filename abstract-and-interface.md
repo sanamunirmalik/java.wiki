@@ -55,11 +55,16 @@ public static void main(String args[]) {
 ***
 
 interface code
+
 package intrface;
+
 interface ll {
- void f1();
+
+void f1();
+
 }
 interface ll2{
+
 void f2();
 }
 class A implements Il,Il2{
